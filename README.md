@@ -1,2 +1,2 @@
 # Summary
-An end-to-end computer vision pipeline for video analytics, including object detection, tracking, and basic event insights using modern deep learning models.
+Google Colab–ready code that implements the loitering detection pipeline using 10–20 short video clip
